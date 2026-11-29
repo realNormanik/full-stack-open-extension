@@ -1,6 +1,6 @@
 import useUserStore from "../stores/userStore";
 
-const baseUrl = "/api/blogs";
+const baseUrl = import.meta.env.DEV ? "/api/blogs" : `${import.meta.env.VITE_API_URL}/api/blogs`;
 
 const authHeader = () => {
   const token = useUserStore.getState().user?.token;

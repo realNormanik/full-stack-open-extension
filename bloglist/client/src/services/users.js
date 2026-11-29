@@ -1,5 +1,7 @@
+const baseUrl = import.meta.env.DEV ? "/api/users" : `${import.meta.env.VITE_API_URL}/api/users`;
+
 const getAll = async () => {
-  const response = await fetch("/api/users");
+  const response = await fetch(baseUrl);
   if (!response.ok) {
     throw new Error("failed to fetch users");
   };
@@ -7,7 +9,7 @@ const getAll = async () => {
 };
 
 const getOne = async (username) => {
-  const response = await fetch(`/api/users/${username}`);
+  const response = await fetch(`${baseUrl}/${username}`);
   if (!response.ok) {
     throw new Error("user not found");
   };
