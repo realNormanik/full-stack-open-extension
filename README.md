@@ -86,7 +86,7 @@ Throughout the extension, I completed 21 exercises, including:
 
 By successfully completing the Extension of the Full Stack Open course, I will earn the following certificate from the University of Helsinki:
 
-**Extension Certificate**: [View Certificate]()
+**Extension Certificate**: [View Certificate](https://courses.mooc.fi/certificates/validate/5e9ub74gng2nky6)
 
 ## 🎓 ECTS Credits
 
