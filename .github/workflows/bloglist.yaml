@@ -15,10 +15,8 @@ jobs:
           - 27017:27017
 
     env:
-      NODE_ENV: test
-      PORT: 3001
-      SECRET: ci-test-secret
-      TEST_MONGODB_URI: mongodb://localhost:27017/bloglist-test
+      MONGODB_URI: mongodb://localhost:27017
+      MONGODB_NAME: bloglist
 
     steps:
       - uses: actions/checkout@v4
